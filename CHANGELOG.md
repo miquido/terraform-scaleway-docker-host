@@ -1,3 +1,10 @@
+## [2.1.2](https://gitlab.miquido.com/miquido/terraform/scaleway-docker-host/compare/v2.1.1...v2.1.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update terraform github.com/miquido/terraform-docker-host to v2.5.0 ([15914ce](https://gitlab.miquido.com/miquido/terraform/scaleway-docker-host/commit/15914ce6785edf276eec9bd22a4d68de02c2089c))
+
 ## [2.1.1](https://gitlab.miquido.com/miquido/terraform/scaleway-docker-host/compare/v2.1.0...v2.1.1) (2026-11-26)
 
 
